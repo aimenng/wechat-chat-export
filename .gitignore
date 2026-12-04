@@ -1,0 +1,28 @@
+# 本机密钥、导出数据与日志：绝不进入 Git 历史
+keys/
+app/keys/
+导出/
+app/导出/
+wechatauto_logs/
+app/wechatauto_logs/
+*.json.bak
+*.export_state.json
+
+# 绿色运行时在本地构建，发布时作为 Release 附件，不提交源码仓库
+runtime/
+微信导出助手.exe
+*.zip
+
+# Python / 构建缓存
+__pycache__/
+*.py[cod]
+*.pyc
+build/
+dist/
+*.spec
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
